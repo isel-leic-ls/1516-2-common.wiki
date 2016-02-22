@@ -5,12 +5,12 @@
 * Entrega da etapa 1 até ao dia 9 de Abril
 * Entrega da etapa 2 até ao dia 30 de Abril
 * Entrega da etapa 3 até ao dia 28 de Maio
-* Entrega da versão final até 18 de Junho
+* Entrega da versão final até o dia 18 de Junho
 
 ## Semanas ##
 
 * S1 - 29/2
-  * apresentação da unidade curricular e ambiente de trabalho.
+  * Apresentação da unidade curricular e ambiente de trabalho.
   
 * S2 - 7/3
   * Etapa 0
@@ -34,12 +34,12 @@
   * Etapa 2
 
 * S9 - 2/5
-  * apresentação da fase 2, realizada pelos grupos
-  * apresentação de temas adicionais (protocolo HTTP, exemplos de código)
+  * Apresentação da fase 2, realizada pelos grupos
+  * Apresentação de temas adicionais (protocolo HTTP, exemplos de código)
 
 * S10 - 9/5
-  * Etapa 3
   * Avaliações
+  * Etapa 3
 
 * S11 - 16/5
   * Etapa 3
