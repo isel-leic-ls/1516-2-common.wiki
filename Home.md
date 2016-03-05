@@ -7,4 +7,8 @@
 
 [Ambiente de trabalho](environment)
 
+# Enunciados #
+
+[Phase 0](phase0)
+
 
