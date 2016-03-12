@@ -66,17 +66,17 @@ This rating information include:
 
 * `GET /movies/{mid}/reviews/{rid}` - returns the full information for the review `rid` of the movie identified by `mid`.
 
-* `GET /tops/ratings/higher/average - returns the detail for the movie with the higher average rating.
+* `GET /tops/ratings/higher/average` - returns the detail for the movie with the higher average rating.
 
-* `GET /tops/{n}/ratings/higher/average - returns a list with the `n` movies with higher average ratings, sorted decreasingly.
+* `GET /tops/{n}/ratings/higher/average` - returns a list with the `n` movies with higher average ratings, sorted decreasingly.
 
-* `GET /tops/ratings/lower/average - returns the detail for the movie with the lower average rating.
+* `GET /tops/ratings/lower/average` - returns the detail for the movie with the lower average rating.
 
-* `GET /tops/{n}/ratings/lower/average - returns a list with the `n` movies with the lower average ratings, sorted decreasingly.
+* `GET /tops/{n}/ratings/lower/average` - returns a list with the `n` movies with the lower average ratings, sorted decreasingly.
 
-* `GET /tops/reviews/higher/count - returns the detail for the movie with most reviews.
+* `GET /tops/reviews/higher/count` - returns the detail for the movie with most reviews.
 
-* `GET /tops/{n}/reviews/higher/count - returns a list with the `n` movies with higher review count.
+* `GET /tops/{n}/reviews/higher/count` - returns a list with the `n` movies with higher review count.
 
 
 ## Non-functional requirements
