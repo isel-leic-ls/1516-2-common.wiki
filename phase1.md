@@ -54,7 +54,7 @@ This rating information include:
     * The rating average
     * The number of votes for each rating value
 
-* `POST /movies/{mid}/reviews - creates a new review for the movie identified by `mid`, given the following parameters
+* `POST /movies/{mid}/reviews` - creates a new review for the movie identified by `mid`, given the following parameters
     * `reviewerName` - the reviewer name 
     * `reviewSummary` - the review summary
     * `review` - the complete review
