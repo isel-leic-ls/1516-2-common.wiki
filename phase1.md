@@ -29,7 +29,7 @@ Each command is defined using the following generic structure
 where
 
 * the `method` defines the type of action to perform (e.g. `GET` or `POST`).
-* the `path` defines the resource on which the command is executed (e.g. `/boards` or `/boards/123`).
+* the `path` defines the resource on which the command is executed (e.g. `/movies` or `/movies/123`).
 * the `parameters` is a sequence of `name=value` pairs, separated by `&` (e.g. `name=LS&description=software+laboratory`).
 
 ## Phase 1 requirements
