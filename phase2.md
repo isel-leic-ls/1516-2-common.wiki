@@ -58,7 +58,7 @@ The application should support the following additional commands
     * `name` - the tag unique name;
     * `description` - the tag description;   
 
-* `GET /collections` - returns the list of collections.
+* `GET /collections` - returns the list of collections, using the insertion order.
 
 * `GET /collections/{cid}` - returns the details for the `cid` collection, namely all the movies in that collection.
 
