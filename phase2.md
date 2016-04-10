@@ -76,7 +76,7 @@ This paging is defined by two parameters (name-value pairs in the `parameters` s
 * `skip` - start position of the subsequence to return.
 
 Both these parameters are optional.
-For instance the command `GET /movies accept:text/html skip=6&top=3` presents the movie subsequence, using the HTML format, starting at the seventh movie and ending on the tenth movie.
+For instance the command `GET /movies accept:text/html skip=6&top=3` returns the movies subsequence starting at the seventh movie and ending on the tenth movie, using the HTML format,
 
 ### Sorting ###
 
