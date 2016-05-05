@@ -14,9 +14,9 @@ Grupos 6 a 10
 
 ## 4ª-feira, dia 13
 
-Grupos 11 a 14
-
 ### 11:00-12:30
+
+Grupos 11 a 14
 
 ## Turma pós-laboral
 
@@ -35,5 +35,4 @@ Grupos 5, 6, 8 e 9
 ### 21:30-23:00
 
 Grupos 10 a 12
-
 
