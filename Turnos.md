@@ -2,7 +2,7 @@
 
 ## Turma diurna
 
-## 2ª-feira, dia 11
+## 2ª-feira, dia 8
 
 ### 9:30-11:00
 
@@ -12,7 +12,7 @@ Grupos 1 a 5
 
 Grupos 6 a 10
 
-## 4ª-feira, dia 13
+## 4ª-feira, dia 10
 
 ### 11:00-12:30
 
@@ -20,13 +20,13 @@ Grupos 11 a 14
 
 ## Turma pós-laboral
 
-## 2ª-feira, dia 11
+## 2ª-feira, dia 8
 
 ### 18:30-20:00
 
 Grupos 1 a 4
 
-## 4ª-feira, dia 13
+## 4ª-feira, dia 10
 
 ### 20:00-21:30
 
