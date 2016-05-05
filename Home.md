@@ -7,6 +7,8 @@
 
 [Ambiente de trabalho](environment)
 
+[Turnos para a avaliação](Turnos)
+
 # Enunciados #
 
 [Phase 0](phase0)
