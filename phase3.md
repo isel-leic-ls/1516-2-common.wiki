@@ -29,6 +29,12 @@ For instance, the document returned on a successful `GET` to `/movies/{mid}` mus
 ![Link graph](https://docs.google.com/drawings/d/1P7ja8mZZuSEeBnwiKAuEthIAA30oSLwMyQUQMEYyKvU/pub?w=1292&h=962)
 (Click [here](https://docs.google.com/drawings/d/1P7ja8mZZuSEeBnwiKAuEthIAA30oSLwMyQUQMEYyKvU/pub?w=1292&h=962) for a bigger picture)
 
+* The `/movies` representation must include links to all the alternative sorting criteria.
+
+* The new `/tops/ratings` must include links to all `/tops/{n}/ratings/...` with `n=5`.
+
+* All the listing must support paging with a page size of 5.
+
 ## Delivery
 
 This project phase must be delivery until May 28 (end of week 12), via the creation of a 0.3.0 tag on the GitHub repository.
