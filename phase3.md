@@ -35,6 +35,8 @@ For instance, the document returned on a successful `GET` to `/movies/{mid}` mus
 
 * All the listing must support paging with a page size of 5.
 
+* All the representations must include a link to the root (home) representation.
+
 ## Delivery
 
 This project phase must be delivery until May 28 (end of week 12), via the creation of a 0.3.0 tag on the GitHub repository.
