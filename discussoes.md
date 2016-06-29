@@ -11,7 +11,7 @@
 
 ### 9 de Julho, Sábado
 
-* 9:30-11:00 - disponível, Grupo 10
+* 9:30-11:00 - Grupo 10
 * 11:00-12:30 - disponível, colocar número de grupo
 * 12:30-14:00 - disponível, colocar número de grupo
 * 14:00-15:30 - disponível, colocar número de grupo
