@@ -5,7 +5,7 @@
 ### 6 de Julho, 4ª-feira
 
 * 15:30-17:00 - Grupo 2
-* 17:00-18:30 - disponível, colocar número de grupo
+* 17:00-18:30 - Grupo 5
 * 18:30-20:00 - Grupo 9
 * 20:00-21:30 - disponível, colocar número de grupo
 
