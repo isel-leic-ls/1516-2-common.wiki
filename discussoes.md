@@ -20,5 +20,5 @@
 
 * 18:30-20:00 - Grupo 1
 * 20:00-21:30 - Grupo 12
-* 21:30-23:00 - disponível, colocar número de grupo
+* 21:30-23:00 - Grupo 11
   
