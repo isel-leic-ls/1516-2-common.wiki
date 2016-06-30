@@ -10,7 +10,7 @@
 
 ##13 de Julho, 4ª-feira##
 
-* 10:00-11:30 - disponível, colocar número de grupo
+* 10:00-11:30 - Grupo 2
 * 11:30-13:00 - disponível, colocar número de grupo
 * 14:00-15:30 disponível, colocar número de grupo
 * 15:30–17:00 - disponível, colocar número de grupo
