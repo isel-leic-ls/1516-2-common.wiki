@@ -2,7 +2,7 @@
 
 ##11 de Julho, 2ª-feira##
 
-* 10:00-11:30 - disponível, colocar número de grupo
+* 10:00-11:30 - G1
 * 11:30-13:00 - G05
 * 14:00-15:30 disponível, colocar número de grupo
 * 15:30–17:00 - disponível, colocar número de grupo
