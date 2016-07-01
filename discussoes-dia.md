@@ -6,7 +6,7 @@
 * 11:30-13:00 - G05
 * 14:00-15:30 disponível, colocar número de grupo
 * 15:30–17:00 - disponível, colocar número de grupo
-* 17:00–18:30 - disponível, colocar número de grupo
+* 17:00–18:30 - Grupo 7
 
 ##13 de Julho, 4ª-feira##
 
