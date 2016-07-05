@@ -14,11 +14,11 @@
 * 9:30-11:00 - Grupo 10
 * 11:00-12:30 - Grupo 8
 * 12:30-14:00 - Grupo 3
-* 14:00-15:30 - Grupo 12
+* 14:00-15:30 - disponível, colocar número de grupo
 
 ### 11 de Julho, 2ª-feira
 
 * 18:30-20:00 - Grupo 1
-* 20:00-21:30 - disponível, colocar número de grupo
+* 20:00-21:30 - Grupo 12
 * 21:30-23:00 - Grupo 11
   
