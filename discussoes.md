@@ -24,6 +24,6 @@
 
 ### 18 de Julho, 2ª-feira
 
-* 18:30-20:00 - disponível, colocar número de grupo ou de aluno
+* 18:30-20:00 - Grupo 6
 * 20:00-21:30 - disponível, colocar número de grupo ou de aluno
 * 21:30-23:00 - disponível, colocar número de grupo ou de aluno
